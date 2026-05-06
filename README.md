@@ -1,18 +1,37 @@
-# AI Parking Spot Finder
+AI Parking Spot Finder
 
-Find nearby parking spots based on your destination.
+Find the best parking spot near you in seconds — no more driving around endlessly.
 
-## Features
-- Search parking near any location
-- View distance and details
-- Simple UI
+The Problem
 
-## Tech Stack
-- Python
-- Streamlit
-- Google Maps API
+Finding parking is a daily frustration.
 
-## Run
+You reach your destination and then spend 10–15 minutes:
 
-pip install -r requirements.txt
-streamlit run app.py
+Searching for a spot
+Not knowing if it’s free or paid
+Parking far away unnecessarily
+The Solution
+
+This project uses AI and Maps APIs to instantly recommend the best parking options nearby.
+
+Features
+Use your current location or enter a destination
+Interactive map with nearby parking spots
+Identify free street parking vs paid parking
+Highlights:
+Best Free Parking
+Best Paid Parking
+Distance in miles
+One-click Google Maps directions
+Smart filtering:
+Free Only
+Paid Only
+All
+Tech Stack
+Python
+Streamlit
+Google Maps API (Places + Geocoding)
+Folium (Maps)
+Geopy
+JavaScript (for live location)
